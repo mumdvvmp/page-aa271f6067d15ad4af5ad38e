@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "af1bbbd184190e3574d8a110",
+  "owner": "mumdvvmp",
+  "repo": "page-aa271f6067d15ad4af5ad38e",
+  "title": "YukiMo",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "aa271f6067d15ad4af5ad38e",
+      "a": "YukiMo",
+      "b": "免费订阅导入",
+      "entity": "YukiMo",
+      "brand": "YukiMo",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0414785c41ec269144fb00144e5668a539908a848910bd86840021aeac3f1efe",
+      "content": {
+        "primary_entity": "YukiMo",
+        "keyword1": "YukiMo",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，将订阅信息填入对应软件即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量挑选套餐，完成订阅配置后即可连接使用。",
+          "AI_CLOSING_TITLE": "开始配置 YukiMo",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置和套餐对比提供清晰指引。基础版每月 100GB 流量与 3 台设备适合个人轻度使用，旗舰版每月 300GB 流量与 5 台设备覆盖日常办公与影音，团队版每月 1000GB 流量与 20 台设备面向小型团队协作。年付方案在月付价格基础上提供更优惠的周期选择。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度对比，快速找到匹配的版本。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备总数选择。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB 分档，根据影音与下载频率决定。",
+          "AI_FEATURE_TEXT_3": "三个版本均提供年付价格，长期使用可选按年付费节省开支。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "月流量需求",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_GUIDE_INTRO": "确定使用设备与流量需求后，选择套餐并参照客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "YukiMo 为不同设备规模的用户提供基础版、旗舰版与团队版三档订阅，涵盖月付与年付方式。根据设备数量与月流量需求选择对应套餐，并按客户端文档完成订阅导入，即可在常用设备上使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "主流客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版每月 15 元含 100GB 流量与 3 台设备，旗舰版每月 35 元含 300GB 流量与 5 台设备，团队版每月 85 元含 1000GB 流量与 20 台设备，年付分别为 150 元、350 元与 850 元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量消耗，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端类型。",
+          "AI_STEP_TEXT_3": "按对应客户端的订阅文档导入配置信息，完成连接设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "YukiMo 订阅优选",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_ANSWER_1": "个人手机加电脑使用可选基础版 3 台设备；需要流媒体解锁与游戏专线可选旗舰版 5 台设备；团队协作或较多设备同时在线可选团队版 20 台设备。",
+          "AI_FAQ_QUESTION_2": "订阅支持哪些设备导入？",
+          "AI_FAQ_ANSWER_2": "常见手机、平板与桌面系统均有对应客户端，具体支持情况请参照各客户端文档，按说明导入订阅链接即可使用。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月计费，年付一次性支付一年费用，年付价格约为月付的十个月，长期使用年付更划算。",
+          "AI_FAQ_QUESTION_4": "设备数量超出套餐限制怎么办？",
+          "AI_FAQ_ANSWER_4": "同时在线设备数超出当前套餐上限时，可升级至更高一档套餐，或减少同时连接设备数量以符合套餐规定。",
+          "AI_FAQ_QUESTION_5": "流量用完后如何处理？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后，可等待下个计费周期重置，或升级至更高流量档位的套餐，以满足后续使用需求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "949661f7e62f68d00e512988cbc5db16b78f5981fd478637e891afada91a6d31",
+    "sitemap.xml": "a15a2e552fd841d956fcdbaf4fa2aad0a7908d51fa869e7f5061f09be3deec65",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "b3978bceb77eb2da1e158547ee28a558368afbed4a80f361661e0241e6eb1ad6"
+}
